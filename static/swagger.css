@@ -1,0 +1,32 @@
+/* Swagger UI Custom Styling */
+
+body {
+    background: #f8fafc;
+}
+
+.swagger-ui .topbar {
+    background-color: #0f172a;
+}
+
+.swagger-ui .info .title {
+    color: #2563eb;
+    font-size: 32px;
+}
+
+.swagger-ui .opblock.opblock-get {
+    border-color: #22c55e;
+}
+
+.swagger-ui .opblock.opblock-post {
+    border-color: #3b82f6;
+}
+
+.swagger-ui .btn.execute {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.swagger-ui .scheme-container {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}

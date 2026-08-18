@@ -1,0 +1,113 @@
+/* =================================
+   Employee Monitoring System
+   Swagger Custom Theme
+================================= */
+
+body {
+    background: #f8fafc !important;
+    font-family: "Segoe UI", Arial, sans-serif !important;
+}
+
+
+/* Top Header */
+
+.topbar {
+    background: linear-gradient(
+        90deg,
+        #1e3a8a,
+        #2563eb
+    ) !important;
+
+    height: 70px !important;
+}
+
+
+.topbar-wrapper img {
+    display: none !important;
+}
+
+
+.topbar-wrapper span {
+    color: white !important;
+    font-size: 24px !important;
+    font-weight: bold !important;
+}
+
+
+/* Main Container */
+
+.swagger-ui .wrapper {
+    max-width: 1200px !important;
+}
+
+
+/* API Title */
+
+.swagger-ui .info .title {
+    color: #2563eb !important;
+    font-size: 36px !important;
+    font-weight: 700 !important;
+}
+
+
+.swagger-ui .info p {
+    color: #475569 !important;
+}
+
+
+/* Endpoint Boxes */
+
+.swagger-ui .opblock {
+    border-radius: 12px !important;
+    margin-bottom: 15px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+
+/* GET */
+
+.swagger-ui .opblock-get {
+    border-color: #10b981 !important;
+}
+
+
+/* POST */
+
+.swagger-ui .opblock-post {
+    border-color: #2563eb !important;
+}
+
+
+/* DELETE */
+
+.swagger-ui .opblock-delete {
+    border-color: #ef4444 !important;
+}
+
+
+/* Buttons */
+
+.swagger-ui .btn {
+    border-radius: 8px !important;
+}
+
+
+.swagger-ui .execute {
+    background: #2563eb !important;
+    border-color: #2563eb !important;
+}
+
+
+/* Response Box */
+
+.swagger-ui .responses-inner {
+    border-radius: 10px;
+}
+
+
+/* Models Section */
+
+.swagger-ui section.models {
+    border-radius: 12px !important;
+    background: white !important;
+}

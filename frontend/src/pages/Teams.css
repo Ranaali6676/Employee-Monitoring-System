@@ -1,0 +1,208 @@
+.teams-page {
+
+    padding: 25px;
+
+    color: #333;
+
+}
+
+
+.teams-page h1 {
+
+    font-size: 28px;
+
+    margin-bottom: 5px;
+
+    color: #222;
+
+}
+
+
+
+.teams-page p {
+
+    color: #666;
+
+    margin-bottom: 25px;
+
+}
+
+
+
+
+.teams-container {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+}
+
+
+
+
+.team-card {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+
+}
+
+
+
+
+.team-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+.team-header h2 {
+
+    font-size: 20px;
+
+    color: #222;
+
+    margin: 0;
+
+}
+
+
+
+.team-header span {
+
+    background: #eef2ff;
+
+    color: #4f46e5;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+
+
+
+/* Table */
+
+.team-card table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+
+
+.team-card thead th {
+
+    background: #2563eb !important;
+
+    color: white !important;
+
+    text-align: left;
+
+    padding: 12px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+
+.team-card tbody td {
+
+    color: #333;
+
+    padding: 12px;
+
+    border-bottom: 1px solid #eee;
+
+    font-size: 14px;
+
+}
+
+
+
+.team-card tbody tr:hover {
+
+    background: #fafafa;
+
+}
+
+
+
+
+
+/* Status */
+
+.team-status {
+
+    display: inline-block;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+
+.team-status {
+
+    background: #ffecec;
+
+    color: #e74c3c;
+
+}
+
+
+
+
+/* Responsive */
+
+@media(max-width:900px){
+
+
+    .team-card {
+
+        overflow-x: auto;
+
+    }
+
+
+    .team-card table {
+
+        min-width:700px;
+
+    }
+
+}

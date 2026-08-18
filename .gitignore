@@ -1,0 +1,35 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+nohup.out
+
+# Node
+node_modules/
+
+# Frontend build
+frontend/build/
+frontend/node_modules/
+
+# Generated files
+uploads/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups
+*_backup_*

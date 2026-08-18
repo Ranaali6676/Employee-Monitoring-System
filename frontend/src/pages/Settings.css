@@ -1,0 +1,168 @@
+.settings-page {
+
+    padding:25px;
+
+}
+
+
+
+.settings-page h1 {
+
+    font-size:28px;
+
+    color:#222;
+
+    margin-bottom:5px;
+
+}
+
+
+
+.settings-page p {
+
+    color:#666;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+.settings-card {
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+
+    max-width:700px;
+
+}
+
+
+
+
+.settings-card h2 {
+
+    margin-bottom:20px;
+
+    color:#222;
+
+}
+
+
+
+
+
+.form-group {
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:18px;
+
+}
+
+
+
+.form-group label {
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+    color:#333;
+
+}
+
+
+
+.form-group input {
+
+    padding:12px;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    font-size:14px;
+
+}
+
+
+
+.form-group input:focus {
+
+    outline:none;
+
+    border-color:#2563eb;
+
+}
+
+
+
+
+
+.toggle-box {
+
+    margin:20px 0;
+
+}
+
+
+
+.toggle-box label {
+
+    font-size:15px;
+
+    color:#333;
+
+}
+
+
+
+.toggle-box input {
+
+    margin-right:10px;
+
+}
+
+
+
+
+
+.save-btn {
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+
+
+.save-btn:hover {
+
+    background:#1d4ed8;
+
+}
